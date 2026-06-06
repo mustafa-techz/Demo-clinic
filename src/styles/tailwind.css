@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background-primary: #FAF8F4;
+  --color-background-secondary: #F5F3EE;
+  --color-card-bg: #FFFFFF;
+  --color-brand-primary: #2F5D50;
+  --color-brand-secondary: #4F7A6A;
+  --color-brand-accent: #D4B483;
+  --color-heading-color: #0F172A;
+  --color-body-text: #334155;
+  --color-border-subtle: rgba(47, 93, 80, 0.08);
+
+  --font-sans: var(--font-outfit), sans-serif;
+  --font-serif: var(--font-playfair), serif;
+
+  --animate-infinite-scroll: infinite-scroll 40s linear infinite;
+
+  @keyframes infinite-scroll {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+}

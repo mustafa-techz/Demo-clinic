@@ -1,0 +1,70 @@
+@import "./tailwind.css";
+
+/* Glassmorphism custom utilities */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(47, 93, 80, 0.08);
+}
+
+.glass-panel-subtle {
+  background: rgba(250, 248, 244, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(47, 93, 80, 0.04);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(47, 93, 80, 0.06);
+  box-shadow: 0 10px 30px -10px rgba(47, 93, 80, 0.05);
+}
+
+.premium-shadow {
+  box-shadow: 0 20px 40px -15px rgba(47, 93, 80, 0.06), 0 0 0 1px rgba(47, 93, 80, 0.03);
+}
+
+.hover-glow {
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.hover-glow:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 30px 60px -15px rgba(47, 93, 80, 0.1), 0 0 0 1px rgba(47, 93, 80, 0.06);
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FAF8F4;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(47, 93, 80, 0.2);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(47, 93, 80, 0.35);
+}
+
+/* Base custom definitions */
+html {
+  scroll-behavior: smooth;
+  background-color: #FAF8F4;
+  color: #334155;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Safe Area Spacer for Floating Button */
+.bottom-fab-space {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
